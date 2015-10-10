@@ -2,7 +2,7 @@
 
 The device has multiple versions. The official version of the Alcatel 6015x is running under FirefoxOS 1.3 and the german version of the phone is apparently running under Firefox 2.0.
 
-# Partition sizes
+# Partition sizes for OT-6015x Russian
 
 | Size(bytes)| Name          | Location              | Description   |
 |:----------:|:-------------:|:---------------------:|:--------------|
