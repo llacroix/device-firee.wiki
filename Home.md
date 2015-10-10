@@ -40,3 +40,25 @@ The device has multiple versions. The official version of the Alcatel 6015x is r
 | 1879030784 | usbmsc        | /dev/block/mmcblk0p33 |   |
 | 1140850688 | userdata      | /dev/block/mmcblk0p32 | Partition where data of the user are stored.  |
 
+## Mounting points
+
+    rootfs / rootfs ro,relatime 0 0
+    tmpfs /dev tmpfs rw,seclabel,nosuid,relatime,size=203012k,nr_inodes=50753,mode=755 0 0
+    devpts /dev/pts devpts rw,seclabel,relatime,mode=600 0 0
+    proc /proc proc rw,relatime 0 0
+    sysfs /sys sysfs rw,seclabel,relatime 0 0
+    selinuxfs /sys/fs/selinux selinuxfs rw,relatime 0 0
+    debugfs /sys/kernel/debug debugfs rw,relatime 0 0
+    none /acct cgroup rw,relatime,cpuacct 0 0
+    tmpfs /mnt/secure tmpfs rw,seclabel,relatime,size=203012k,nr_inodes=50753,mode=700 0 0
+    tmpfs /mnt/asec tmpfs rw,seclabel,relatime,size=203012k,nr_inodes=50753,mode=755,gid=1000 0 0
+    tmpfs /mnt/obb tmpfs rw,seclabel,relatime,size=203012k,nr_inodes=50753,mode=755,gid=1000 0 0
+    none /dev/cpuctl cgroup rw,relatime,cpu 0 0
+    /dev/block/platform/msm_sdcc.1/by-name/system /system ext4 ro,seclabel,relatime,data=ordered 0 0
+    /dev/block/platform/msm_sdcc.1/by-name/custpack /custpack ext4 ro,seclabel,relatime,data=ordered 0 0
+    /dev/block/platform/msm_sdcc.1/by-name/userdata /data ext4 rw,seclabel,nosuid,nodev,relatime,noauto_da_alloc,data=ordered 0 0
+    /dev/block/platform/msm_sdcc.1/by-name/cache /cache ext4 rw,seclabel,nosuid,nodev,relatime,data=ordered 0 0
+    /dev/block/platform/msm_sdcc.1/by-name/persist /persist ext4 rw,seclabel,nosuid,nodev,relatime,data=ordered 0 0
+    /dev/block/platform/msm_sdcc.1/by-name/modem /firmware vfat ro,relatime,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=cp437,iocharset=iso8859-1,shortname=lower,errors=remount-ro 0 0
+    /dev/block/vold/259:1 /storage/sdcard0 vfat rw,dirsync,nosuid,nodev,noexec,relatime,uid=1000,gid=1015,fmask=0207,dmask=0207,allow_utime=0020,codepage=cp437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro 0 0
+    /dev/block/vold/179:65 /storage/sdcard1 vfat rw,dirsync,nosuid,nodev,noexec,relatime,uid=1000,gid=1023,fmask=0207,dmask=0207,allow_utime=0020,codepage=cp437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro 0 0
