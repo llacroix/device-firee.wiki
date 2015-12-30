@@ -107,5 +107,77 @@ Number  Start   End     Size    File system  Name          Flags
 31      665MB   875MB   210MB   ext2         custpack
 32      881MB   2022MB  1141MB  ext4         userdata
 33      2022MB  3901MB  1879MB  fat32        usbmsc
-```
+
+cat /proc/partitions
+major minor  #blocks  name
+
+ 179        0    3817472 mmcblk0
+ 179        1      65536 mmcblk0p1
+ 179        2        512 mmcblk0p2
+ 179        3        128 mmcblk0p3
+ 179        4         32 mmcblk0p4
+ 179        5        512 mmcblk0p5
+ 179        6        500 mmcblk0p6
+ 179        7      15360 mmcblk0p7
+ 179        8        500 mmcblk0p8
+ 179        9       1024 mmcblk0p9
+ 179       10       1536 mmcblk0p10
+ 179       11       1536 mmcblk0p11
+ 179       12     368640 mmcblk0p12
+ 179       13      32768 mmcblk0p13
+ 179       14      73728 mmcblk0p14
+ 179       15      15360 mmcblk0p15
+ 179       16       1024 mmcblk0p16
+ 179       17       1536 mmcblk0p17
+ 179       18          1 mmcblk0p18
+ 179       19          8 mmcblk0p19
+ 179       20      10240 mmcblk0p20
+ 179       21       1024 mmcblk0p21
+ 179       22       1024 mmcblk0p22
+ 179       23       1536 mmcblk0p23
+ 179       24       1536 mmcblk0p24
+ 179       25       1536 mmcblk0p25
+ 179       26        256 mmcblk0p26
+ 179       27         10 mmcblk0p27
+ 179       28        512 mmcblk0p28
+ 179       29        500 mmcblk0p29
+ 179       30        500 mmcblk0p30
+ 179       31     204800 mmcblk0p31
+ 259        0    1114112 mmcblk0p32
+ 259        1    1834991 mmcblk0p33
+ 179       32        512 mmcblk0rpmb
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 DDR -> /dev/block/mmcblk0p4
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 aboot -> /dev/block/mmcblk0p5
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 abootbk -> /dev/block/mmcblk0p28
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 boot -> /dev/block/mmcblk0p7
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 cache -> /dev/block/mmcblk0p14
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 custpack -> /dev/block/mmcblk0p31
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 fota -> /dev/block/mmcblk0p27
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 fsc -> /dev/block/mmcblk0p18
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 fsg -> /dev/block/mmcblk0p17
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 misc -> /dev/block/mmcblk0p16
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 modem -> /dev/block/mmcblk0p1
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 modemst1 -> /dev/block/mmcblk0p10
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 modemst2 -> /dev/block/mmcblk0p11
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 pad -> /dev/block/mmcblk0p9
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 persist -> /dev/block/mmcblk0p13
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 recovery -> /dev/block/mmcblk0p15
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 rpm -> /dev/block/mmcblk0p6
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 rpmbk -> /dev/block/mmcblk0p29
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 sbl1 -> /dev/block/mmcblk0p2
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 sdi -> /dev/block/mmcblk0p3
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 secro -> /dev/block/mmcblk0p26
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 splash -> /dev/block/mmcblk0p20
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 ssd -> /dev/block/mmcblk0p19
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 studypara1 -> /dev/block/mmcblk0p23
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 studypara2 -> /dev/block/mmcblk0p24
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 studypara3 -> /dev/block/mmcblk0p25
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 system -> /dev/block/mmcblk0p12
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 traceability -> /dev/block/mmcblk0p21
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 tuningpara -> /dev/block/mmcblk0p22
+lrwxrwxrwx    1 root     root            20 Jan  6 20:14 tz -> /dev/block/mmcblk0p8
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 tzbk -> /dev/block/mmcblk0p30
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 usbmsc -> /dev/block/mmcblk0p33
+lrwxrwxrwx    1 root     root            21 Jan  6 20:14 userdata -> /dev/block/mmcblk0p32
+
 ```
