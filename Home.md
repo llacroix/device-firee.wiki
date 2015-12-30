@@ -62,3 +62,50 @@ The device has multiple versions. The official version of the Alcatel 6015x is r
     /dev/block/platform/msm_sdcc.1/by-name/modem /firmware vfat ro,relatime,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=cp437,iocharset=iso8859-1,shortname=lower,errors=remount-ro 0 0
     /dev/block/vold/259:1 /storage/sdcard0 vfat rw,dirsync,nosuid,nodev,noexec,relatime,uid=1000,gid=1015,fmask=0207,dmask=0207,allow_utime=0020,codepage=cp437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro 0 0
     /dev/block/vold/179:65 /storage/sdcard1 vfat rw,dirsync,nosuid,nodev,noexec,relatime,uid=1000,gid=1023,fmask=0207,dmask=0207,allow_utime=0020,codepage=cp437,iocharset=iso8859-1,shortname=mixed,utf8,errors=remount-ro 0 0
+
+
+## Partitions on German OT-6015X with Firefox OS 2.0
+
+```
+adb shell  parted /dev/block/mmcblk0 print
+Model: MMC N5XZMB (sd/mmc)
+Disk /dev/block/mmcblk0: 3909MB
+Sector size (logical/physical): 512B/512B
+Partition Table: gpt
+
+Number  Start   End     Size    File system  Name          Flags
+ 1      8389kB  75.5MB  67.1MB  fat16        modem
+ 2      75.5MB  76.0MB  524kB                sbl1
+ 3      76.0MB  76.2MB  131kB                sdi
+ 4      83.9MB  83.9MB  32.8kB               DDR
+ 5      92.3MB  92.8MB  524kB                aboot
+ 6      92.8MB  93.3MB  512kB                rpm
+ 7      101MB   116MB   15.7MB               boot
+ 8      117MB   118MB   512kB                tz
+ 9      118MB   119MB   1049kB               pad
+10      119MB   121MB   1573kB               modemst1
+11      121MB   122MB   1573kB               modemst2
+12      126MB   503MB   377MB                system
+13      503MB   537MB   33.6MB  ext4         persist
+14      537MB   612MB   75.5MB  ext4         cache
+15      612MB   628MB   15.7MB               recovery
+16      629MB   630MB   1049kB               misc
+17      638MB   639MB   1573kB               fsg
+18      646MB   646MB   1024B                fsc
+19      646MB   646MB   8192B                ssd
+20      646MB   656MB   10.5MB               splash
+21      656MB   657MB   1049kB               traceability
+22      657MB   659MB   1049kB               tuningpara
+23      659MB   660MB   1573kB               studypara1
+24      660MB   662MB   1573kB               studypara2
+25      662MB   663MB   1573kB               studypara3
+26      663MB   663MB   262kB                secro
+27      663MB   664MB   10.2kB               fota
+28      664MB   664MB   524kB                abootbk
+29      664MB   665MB   512kB                rpmbk
+30      665MB   665MB   512kB                tzbk
+31      665MB   875MB   210MB   ext2         custpack
+32      881MB   2022MB  1141MB  ext4         userdata
+33      2022MB  3901MB  1879MB  fat32        usbmsc
+```
+```
